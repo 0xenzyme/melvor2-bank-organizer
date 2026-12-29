@@ -1,8 +1,26 @@
 # Melvor Bank Organizer
 
-《Melvor Idle 2》的物品分类 Mod。读取游戏当前的物品数据库，生成原生银行配置，先预览，再由玩家确认应用。
+《Melvor Idle 2》的物品分类配置与生成工具。直接使用配置时，不需要安装 Mod。
 
-## 功能
+## 直接使用：导入配置，无需安装 Mod
+
+仓库中的 [bank-config-base64.txt](bank-config-base64.txt) 是游戏原生银行配置，包含六个标签和 `1,811` 种物品的默认归属，不包含任何物品数量或个人锁定、占位符状态。
+
+- [打开仓库中的配置文件](bank-config-base64.txt)
+- [打开 Raw 文本](https://raw.githubusercontent.com/0xenzyme/melvor2-bank-organizer/main/bank-config-base64.txt)
+
+使用方法：
+
+1. 先打开游戏的“仓库设置”，使用“生成仓库配置”备份当前配置。
+2. 打开上面的 TXT，全选并复制全部内容。
+3. 在“仓库设置 → 导入仓库配置”中粘贴这段 Base64 文本并导入。
+4. 导入后游戏会自动启用“锁定仓库配置”。如需手动移动物品或修改标签，取消勾选最下方的“锁定仓库配置”即可。
+
+导入会覆盖当前角色的全部银行配置，游戏原生导入无法撤销，因此务必先备份。配置已在游戏 `0.11.9-alpha.7` 上验证；其他版本可能使用不同的物品数据。游戏未来新增且不在配置中的物品会进入 `Inbox`。
+
+普通使用者完成以上步骤即可。下面的 Mod 只用于重新生成、预览和更新配置。
+
+## Mod 功能
 
 - 默认建立 `Inbox`、`Equipment & Tools`、`Materials`、`Consumables`、`Box`、`Sell Pile` 六个标签。
 - 读取物品 ID、能力、技能产物与原料标签，不依赖物品名称猜测分类。
@@ -15,9 +33,11 @@
 
 已在 macOS Apple Silicon、游戏 `0.11.9-alpha.7`、Astrolabe Loader `0.5.17` 上验证。
 
-## 安装
+## 可选：安装 Mod 生成自定义配置
 
-需要 Astrolabe Loader 或与其 API 兼容的 Melvor Mod Loader。macOS Apple Silicon 使用 [Astrolabe Loader](https://github.com/Astrolabe-Melvor/loader)；Windows 安装方式未实测。
+如果只需要上面整理好的六标签配置，无需安装 Mod。需要重新读取物品、修改分类规则或生成自己的配置时，再安装 Mod。
+
+Mod 需要 Astrolabe Loader 或与其 API 兼容的 Melvor Mod Loader。macOS Apple Silicon 使用 [Astrolabe Loader](https://github.com/Astrolabe-Melvor/loader)；Windows 安装方式未实测。
 
 1. 关闭游戏并备份存档。
 2. 安装 Mod Loader。
