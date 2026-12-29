@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>MelvorBankOrganizer</AssemblyName>
+    <RootNamespace>MelvorBankOrganizer</RootNamespace>
+    <Version>0.2.0</Version>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <GameDir Condition="'$(GameDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/Melvor Idle 2</GameDir>
+    <GameData Condition="'$(GameData)' == ''">$(GameDir)/Melvor2.app/Contents/Resources/data_GamesByMalcs.Melvor2_macos_arm64</GameData>
+    <LoaderDir Condition="'$(LoaderDir)' == ''">$(GameDir)/Melvor2.app/Contents/Resources/data_MelvorModLoader_macos_arm64</LoaderDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MelvorModLoader">
+      <HintPath>$(LoaderDir)/MelvorModLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>$(GameData)/GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GamesByMalcs.Melvor2">
+      <HintPath>$(GameData)/GamesByMalcs.Melvor2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bank-rules.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

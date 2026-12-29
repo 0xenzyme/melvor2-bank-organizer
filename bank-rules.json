@@ -1,0 +1,32 @@
+{
+  "tabs": [
+    "Inbox",
+    "Equipment & Tools",
+    "Materials",
+    "Consumables",
+    "Box",
+    "Sell Pile"
+  ],
+  "preserveExistingTabs": [
+    "Sell Pile"
+  ],
+  "materialSkillTags": [
+    "Woodcutting",
+    "Fishing",
+    "Firemaking",
+    "Mining",
+    "Smithing",
+    "Crafting",
+    "Fletching",
+    "Runecrafting",
+    "Farming",
+    "Ranching",
+    "Hunting",
+    "HuntingProcessing"
+  ],
+  "consumableProductTags": [
+    "Cooking",
+    "Herblore"
+  ],
+  "overrides": {}
+}
